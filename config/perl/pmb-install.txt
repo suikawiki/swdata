@@ -8,7 +8,7 @@ Cwd~3.75
 Data::Dumper~2.183
 Digest::SHA~6.04
 Exporter::Lite~0.09
-File::Path~2.19
+File::Path~2.20
 File::Temp~0.2312
 IO::AIO~4.81
 IO::FDPass~1.3
