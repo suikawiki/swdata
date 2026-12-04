@@ -2,10 +2,11 @@ AnyEvent~7.17
 AnyEvent::AIO~1.1
 AnyEvent::FileLock~0.06
 AnyEvent::Fork~1.32
+AnyEvent::Handle
 Canary::Stability~2013
 Carp~1.50
 Cwd~3.75
-Data::Dumper~2.183
+Data::Dumper~2.193
 Digest::SHA~6.04
 Exporter::Lite~0.09
 File::Path~2.20
