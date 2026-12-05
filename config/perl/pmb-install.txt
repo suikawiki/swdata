@@ -21,7 +21,7 @@ Net::SSLeay
 Path::Class~0.37
 Path::Tiny~0.150
 Proc::FastSpawn~1.2
-Scalar::Util~1.70
+Scalar::Util~1.71
 Socket~2.043
 Test::More~1.302226
 Time::HiRes~1.9764
