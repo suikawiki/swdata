@@ -2,7 +2,6 @@ AnyEvent~7.17
 AnyEvent::AIO~1.1
 AnyEvent::FileLock~0.06
 AnyEvent::Fork~1.32
-AnyEvent::Util
 Canary::Stability~2013
 Carp~1.50
 Cwd~3.75
@@ -19,7 +18,7 @@ Math::BigInt~2.005003
 Method::WeakCallback~0.04
 Net::SSLeay
 Path::Class~0.37
-Path::Tiny~0.150
+Path::Tiny~0.152
 Proc::FastSpawn~1.2
 Scalar::Util~1.71
 Socket~2.043
