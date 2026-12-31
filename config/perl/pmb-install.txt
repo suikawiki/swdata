@@ -24,5 +24,5 @@ Scalar::Util~1.71
 Socket~2.043
 Test::More~1.302226
 Time::HiRes~1.9764
-Time::Local~1.36
+Time::Local~1.37
 common::sense~3.75
